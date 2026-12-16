@@ -1,0 +1,28 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: e9f1c001-9d92-4404-a9fa-e9f9bb735eb6
+  title: "NSF Unidata: Open Data, Open Tools, and Your Science"
+  subtitle: 2027 AMS Student Conference Workshop
+  # description:
+  # keywords: []
+  # authors: []
+  github: Unidata/2027-ams-studentconference
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  toc:
+    - file: ams-studentconference/index.md
+    - file: ams-studentconference/setup.md
+    - file: ams-studentconference/examples/index.md
+      children:
+        - file: ams-studentconference/examples/python-awips/index.md
+          children:
+            - pattern: ams-studentconference/examples/python-awips/*.ipynb
+        - file: ams-studentconference/examples/metpy/index.md
+          children:
+            - pattern: ams-studentconference/examples/metpy/*.ipynb
+    - file: LINKS.md
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
