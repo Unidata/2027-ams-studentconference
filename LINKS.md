@@ -2,9 +2,9 @@
 
 ## This Workshop
 
-[GitHub Repository](https://github.com/unidata/2026-ams-studentconference)  
+[GitHub Repository](https://github.com/unidata/2027-ams-studentconference)  
 [Workshop Content Website](https://unidata.github.io/2027-ams-studentconference/)  
-[Science Gateway JupyterHub login](http://pyaos-workshop.unidata.ucar.edu/)  
+[Science Gateway JupyterHub login](https://pyaos-workshop.unidata.ucar.edu/)  
 [Apply for our internship\!](https://www.unidata.ucar.edu/community/internship)
 
 ## NSF Unidata Socials
@@ -14,6 +14,15 @@ Twitter / X: [@unidata](https://x.com/unidata)
 Bluesky: [@unidata.bsky.social](https://bsky.app/profile/unidata.bsky.social)  
 Facebook: [https://www.facebook.com/Unidata/](https://www.facebook.com/Unidata/)  
 Linkedin: [https://www.linkedin.com/company/unidatanews](https://www.linkedin.com/company/unidatanews)
+
+## Science Gateway
+
+[Science Gateway Website](https://www.unidata.ucar.edu/science-gateway)  
+[Request your own Science Gateway](https://www.unidata.ucar.edu/science-gateway/request-jupyterhub)
+
+## eLearning
+
+[Learning Experiences from NSF Unidata](https://www.unidata.ucar.edu/science-gateway/education-hub)
 
 ## AWIPS
 
@@ -30,8 +39,8 @@ Linkedin: [https://www.linkedin.com/company/unidatanews](https://www.linkedin.co
 
 ### Training:
 
-[Learn AWIPS CAVE (asynchronous training)](https://elearning.unidata.ucar.edu/enrol/index.php?id=2)  
-[Learn Python-AWIPS (asynchronous training)](https://elearning.unidata.ucar.edu/enrol/index.php?id=4)  
+[Learn AWIPS CAVE (asynchronous training)](https://learn.meted.ucar.edu/#/online-courses/d2a82d41-7175-4c37-8b37-feda4bfb5b02)  
+[Learn Python-AWIPS (asynchronous training)](https://learn.meted.ucar.edu/#/online-courses/7af16a6d-cfbd-4d54-acf6-c2f0d0f66404)  
 [Python-AWIPS example notebooks](https://unidata.github.io/awips2/appendix/educational-resources/#python-awips-example-notebooks)  
 [YouTube Videos](https://unidata.github.io/awips2/appendix/educational-resources/#youtube-channel-and-playlist)  
 [AWIPS Blog Series](https://unidata.github.io/awips2/appendix/educational-resources/#awips-tips-blog-series)
@@ -41,15 +50,6 @@ Linkedin: [https://www.linkedin.com/company/unidatanews](https://www.linkedin.co
 ## MetPy
 
 [MetPy Documentation](https://unidata.github.io/MetPy/latest/)  
-[Project Pythia MetPy Cookbook](http://projectpythia.org/metpy-cookbook/)  
+[Project Pythia MetPy Cookbook](https://projectpythia.org/metpy-cookbook/)  
 [MetPy Mondays YouTube Playlist](https://www.youtube.com/playlist?list=PLQut5OXpV-0ir4IdllSt1iEZKTwFBa7kO)  
 [MetPy Support Contact Information](https://unidata.github.io/MetPy/latest/userguide/SUPPORT.html)
-
-## Science Gateway
-
-[Science Gateway Website](https://www.unidata.ucar.edu/science-gateway)  
-[Request your own Science Gateway](https://www.unidata.ucar.edu/science-gateway/request-jupyterhub)
-
-## eLearning
-
-[Learning Experiences from NSF Unidata](https://elearning.unidata.ucar.edu/examples/LXP/#/)

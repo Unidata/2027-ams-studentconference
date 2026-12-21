@@ -1,4 +1,4 @@
-# NSF Unidata: Open Data, Open Tools, and You
+# NSF Unidata: Open Data, Open Tools, and Your Science
 
 ### 2027 AMS Student Conference Workshop
 
@@ -82,8 +82,6 @@ open source software. Learn how these tools can benefit you
 as a student and throughout your professional career.
 
 **Presenter:** Drew Camron
-
----
 
 ---
 

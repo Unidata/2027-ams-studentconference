@@ -4,11 +4,11 @@ For synchronous workshop learners, we have two separate ways you can participate
 During the workshop, you will be given access to NSF Unidata's Science Gateway to do your work on NSF's Jetstream Cloud.
 If you prefer or require doing the work with your offline environment, please do.
 
-## ☁️ Using the [NSF Unidata Science Gateway](https://science-gateway.unidata.ucar.edu/) cloud environment
+## ☁️ Using the [NSF Unidata Science Gateway](https://www.unidata.ucar.edu/science-gateway) cloud environment
 
 During the AMS Annual Meeting, you can do all of this work on our very own _gateway_ to the NSF Jetstream Cloud!
 You have received instructions from NSF Unidata on how to access Science Gateway.
-After you are given access, you can sign in to Science Gateway with at [pyaos-workshop.unidata.ucar.edu](https://pyaos-workshop.unidata.ucar.edu "Access the NSF Unidata JupyterHub").
+After you are given access, you can sign in to Science Gateway at [pyaos-workshop.unidata.ucar.edu](https://pyaos-workshop.unidata.ucar.edu "Access the NSF Unidata JupyterHub").
 
 When you first sign in, it may take a few seconds for your personal workspace to populate and your coding environment to be fully set up.
 From here you will discover a Jupyter Lab interface pre-populated with these materials and a few tools to enable you to update the materials if needed.
@@ -24,14 +24,14 @@ Please have this environment prepared ahead of time if you'll be using your own 
 > 1. [Install Miniforge](https://github.com/conda-forge/miniforge?tab=readme-ov-file#miniforge "Miniforge download and installation page") if you don't already have command-line access to `conda`.
 > 1. Get a copy of this code!
 >    You have a few options from the green button above,  
->    a. `git clone https://github.com/Unidata/2026-ams-studentconference.git` from your command line, within some directory on your computer.
+>    a. `git clone https://github.com/Unidata/2027-ams-studentconference.git` from your command line, within some directory on your computer.
 >    [Install git](https://github.com/git-guides/install-git "Git download and installation page") if necessary.
 >    If you're comfortable with `git`, we recommend this approach as it will let you keep this code regularly up to date.  
 >    b. [`Open with GitHub Desktop`](https://desktop.github.com/ "GitHub Desktop app download page") if you have and prefer this graphically-focused software.  
->    c. [`Download ZIP`](<(https://github.com/unidata/2026-ams-studentconference/releases/refs/heads/main.zip)> "Download link for these course materials") if you prefer to get a single snapshot of the code right here and now.
+>    c. [`Download ZIP`](https://github.com/Unidata/2027-ams-studentconference/archive/refs/heads/main.zip) if you prefer to get a single snapshot of the code right here and now.
 > 1. Wherever you have this code saved, set up your Python environment with `conda env create -f environment.yml` from your command line.
 > 1. Give this some time.
->    Once it's done, activate this new environment with `conda activate 2026-ams-studentconference`.
+>    Once it's done, activate this new environment with `conda activate 2027-ams-studentconference`.
 >    Always do this before starting on work for this workshop!
 > 1. Launch Jupyter and get to coding with `jupyter lab`.
 >    Don't forget to activate your environment first!
